@@ -1,0 +1,24 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "SelmerCompanions.lem_mult",
+    "SelmerCompanions.prop_tors_isom",
+    "SelmerCompanions.prop_canon",
+    "SelmerCompanions.prop_3Comps",
+    "SelmerCompanions.lem_kodaira_check",
+    "SelmerCompanions.thm_main",
+    "SelmerCompanions.lem_Q_isog",
+    "SelmerCompanions.prop_isog",
+    "SelmerCompanions.thm_intro"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice",
+    "SelmerCompanions.mazurRubin_three_selmer_companions",
+    "SelmerCompanions.mazurKenku_cyclic_isogeny_degree",
+    "SelmerCompanions.no_even_cyclic_isogeny_E_qt_H_qt"
+  ]
+}
